@@ -1,8 +1,9 @@
-# Borrador: Modelo de Proceso del Equipo GHGH
+# Borrador: Modelo de Proceso — Equipo 4Bytes
 
 **Curso:** Ingeniería de Software I — Semestre 2026-II  
 **Guía:** Aprendizaje Autónomo N.º 01  
-**Integrantes:** jhonfredy77, alexbrayangutirrezhuanca, JaysonSmit
+**Proyecto:** Sistema de Gestión para el Acopio de Leche  
+**Integrantes:** jhonsaul1234, jhonfredy77, alexbrayangutirrezhuanca, JaysonSmit
 
 ---
 
@@ -10,37 +11,46 @@
 
 **Modelo Ágil (Scrum)**
 
-El equipo ha decidido adoptar el modelo de proceso ágil, específicamente Scrum, para el desarrollo del sistema de gestión de ventas.
+El equipo 4Bytes ha decidido adoptar el modelo de proceso ágil con Scrum para el desarrollo del Sistema de Gestión para el Acopio de Leche.
 
 ---
 
-## 2. Justificación
+## 2. Comparativa de modelos de proceso
 
-El proyecto consiste en una plataforma web para registrar productos, clientes y pedidos, con control de inventario y reportes. Esta naturaleza implica requisitos que pueden evolucionar durante el desarrollo, ya que los usuarios finales (vendedores y administradores) pueden descubrir nuevas necesidades al interactuar con cada versión entregada.
+Antes de elegir, el equipo analizó tres modelos:
 
-El modelo ágil se ajusta mejor al proyecto por las siguientes razones:
-
-- **Entregas incrementales:** Permite mostrar funcionalidades concretas al final de cada sprint (por ejemplo: primero el módulo de productos, luego el de clientes, luego pedidos), obteniendo retroalimentación temprana.
-- **Adaptación al cambio:** Los requisitos de un sistema de ventas cambian con frecuencia (nuevos tipos de descuentos, integraciones, reportes adicionales). Scrum permite incorporar estos cambios entre sprints sin desestabilizar todo el plan.
-- **Colaboración del equipo:** Con 3 integrantes, la comunicación es directa y el tablero de tareas facilita la coordinación sin burocracia excesiva.
-- **Visibilidad continua:** Las revisiones de sprint permiten al docente y al equipo verificar el avance real frente al planeado.
-
-En comparación:
-- El modelo **en cascada** sería inadecuado porque requiere que todos los requisitos estén definidos desde el inicio, lo cual es difícil en un proyecto académico donde el alcance se va refinando.
-- El modelo **incremental** sería una alternativa válida, pero Scrum añade la gestión de roles, eventos y artefactos que permiten mayor control y visibilidad, alineándose con las áreas de Proceso y Gestión del SWEBOK.
+| Modelo       | Características principales | Adecuación al proyecto |
+|-------------|----------------------------|------------------------|
+| **Cascada**  | Fases secuenciales y rígidas. Todos los requisitos deben definirse al inicio. Difícil adaptarse a cambios. | Baja — el proyecto tiene requisitos que pueden evolucionar al interactuar con los usuarios del acopio. |
+| **Incremental** | Se entrega el sistema por partes funcionales. Permite incorporar cambios entre incrementos. | Media — válida, pero no ofrece la visibilidad ni el control de proceso que Scrum brinda. |
+| **Ágil (Scrum)** | Sprints cortos, entregas frecuentes, roles definidos, revisión continua. Altamente adaptable. | Alta — permite entregar módulos funcionales (productores, entregas, calidad, pagos) de forma iterativa y ajustar según retroalimentación. |
 
 ---
 
-## 3. Riesgos y limitaciones del enfoque ágil
+## 3. Justificación de la elección
 
-1. **Alcance difícil de estimar al inicio:** Al no definir todos los requisitos desde el principio, puede ser complicado estimar el esfuerzo total del proyecto. Esto puede generar incertidumbre sobre qué tan completo estará el sistema al final del semestre.
+El Sistema de Gestión para el Acopio de Leche involucra múltiples módulos interdependientes: gestión de productores, registro de entregas, control de calidad, pagos y reportes. Los usuarios del sistema (administrador, responsable de acopio, responsable de calidad, responsable de pagos y productor) tienen necesidades que se irán precisando a medida que interactúen con el sistema.
 
-2. **Dependencia de la disponibilidad del equipo:** Scrum asume reuniones frecuentes (daily, planning, review). Con tres integrantes que tienen otras materias y compromisos, coordinar estos eventos puede ser difícil, degradando la efectividad del proceso si no se cumplen.
+Por ello, el modelo ágil con Scrum es el más adecuado:
+
+- **Entregas incrementales por módulo:** Cada sprint puede entregar un módulo funcional. Por ejemplo: Sprint 1 → gestión de productores; Sprint 2 → registro de entregas; Sprint 3 → control de calidad y pagos.
+- **Retroalimentación temprana:** Al mostrar avances reales en cada sprint, es posible corregir el rumbo antes de invertir esfuerzo en funcionalidades incorrectas.
+- **Gestión de cambios:** Si los criterios de calidad de la leche o los cálculos de pago cambian, Scrum permite incorporarlo al siguiente sprint sin afectar lo ya entregado.
+- **Visibilidad del avance:** El tablero de tareas y las revisiones de sprint permiten al docente y al equipo verificar el progreso real frente al planificado, alineándose con las áreas de **Proceso de ingeniería de software** y **Gestión de la ingeniería de software** del SWEBOK V4.0.
+- **Equipo pequeño:** Con 4 integrantes, la comunicación directa y los roles de Scrum (Coordinador de Sprint, Decisiones Técnicas, Deuda Técnica, Integración y Revisión) se adaptan perfectamente a la dinámica del equipo.
+
+---
+
+## 4. Riesgos y limitaciones del enfoque ágil
+
+1. **Alcance difícil de estimar al inicio:** Al no definir todos los requisitos desde el principio, puede ser complicado estimar el esfuerzo total del proyecto dentro del semestre. Si no se prioriza bien el backlog, el sistema podría quedar incompleto en los módulos más complejos (pagos, reportes).
+
+2. **Dependencia de la disponibilidad del equipo:** Scrum asume reuniones frecuentes (planning, review, retrospectiva). Con cuatro integrantes que tienen otras materias y compromisos académicos, coordinar estos eventos puede ser difícil, reduciendo la efectividad del proceso si los eventos no se realizan de manera consistente.
 
 ---
 
 ## Referencias
 
-- Washizaki, H. (Ed.). (2024). *SWEBOK V4.0*. IEEE Computer Society.
+- Washizaki, H. (Ed.). (2024). *Guide to the Software Engineering Body of Knowledge (SWEBOK), Version 4.0*. IEEE Computer Society.
 - Sommerville, I. (2016). *Ingeniería de software* (10.ª ed., cap. 2). Pearson.
 - Schwaber, K., & Sutherland, J. *La Guía de Scrum* (versión vigente).

@@ -1,16 +1,47 @@
-# sw1-GHGH-
+# sw1-GHGH- · Equipo 4Bytes
 
-## Equipo GHGH
+## Datos generales
 
-| Rol | Integrante | Usuario GitHub |
-|-----|-----------|----------------|
-| I1 – Coordinador de Sprint | Integrante 1 | [@jhonfredy77](https://github.com/jhonfredy77) |
-| I2 – Decisiones Técnicas | Integrante 2 | [@alexbrayangutirrezhuanca](https://github.com/alexbrayangutirrezhuanca) |
-| I3 – Deuda Técnica | Integrante 3 | [@JaysonSmit](https://github.com/JaysonSmit) |
+| Dato             | Información                                |
+| ---------------- | ------------------------------------------ |
+| Proyecto         | Sistema de Gestión para el Acopio de Leche |
+| Semestre         | 2026-II                                    |
+| Equipo           | 4Bytes                                     |
+| Área             | Ingeniería de Sistemas                     |
+| Tipo de proyecto | Sistema de información web                 |
+| Repositorio      | sw1-GHGH-                                  |
 
-## Idea de proyecto
+## Integrantes
 
-Sistema de gestión de ventas — plataforma web para registrar productos, clientes y pedidos, con control de inventario y reportes básicos.
+| Rol | Usuario GitHub |
+|-----|----------------|
+| I1 – Coordinador de Sprint | [@jhonsaul1234](https://github.com/jhonsaul1234) |
+| I2 – Decisiones Técnicas   | [@jhonfredy77](https://github.com/jhonfredy77) |
+| I3 – Deuda Técnica         | [@alexbrayangutirrezhuanca](https://github.com/alexbrayangutirrezhuanca) |
+| I4 – Integración y Revisión| [@JaysonSmit](https://github.com/JaysonSmit) |
+
+## Descripción del proyecto
+
+Sistema web para digitalizar y organizar el proceso de acopio de leche: registro de productores, recepción y control de entregas, verificación de calidad, gestión de pagos y generación de reportes.
+
+## Tecnologías propuestas
+
+- **Frontend:** Angular
+- **Backend:** Spring Boot
+- **Base de datos:** MySQL
+- **Control de versiones:** Git / GitHub
+- **Documentación:** Markdown / UML
+
+## Estructura del repositorio
+
+```
+sw1-GHGH-/
+├── README.md
+└── docs/
+    ├── proceso-borrador.md
+    ├── adr/
+    └── deuda-tecnica/
+```
 
 ## Curso
 
